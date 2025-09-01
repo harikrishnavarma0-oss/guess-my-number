@@ -1,0 +1,158 @@
+@import url('https://fonts.googleapis.com/css?family=Press+Start+2P&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+}
+html{
+    font-size: 62.5%;
+     box-sizing: inherit;
+      box-sizing: border-box;
+}
+body{
+  
+      font-family: 'Press Start 2P', cursive;
+    color: #d5bdaf;
+/*
+* Created with https://www.css-gradient.com
+* Gradient link: https://www.css-gradient.com/?c1=4f5352&c2=d6cecd&gt=r&gd=dtl
+*/
+ color: #eee;
+  background-color: #222;
+  /* background-color: #60b347; */
+
+
+}
+.my-header{
+    display: flex;
+    padding: 5rem;
+    justify-content: center;
+    
+}
+header {
+  position: relative;
+  height: 35vh;
+  border-bottom: 7px solid #eee;
+}
+h1{
+position: absolute;
+font-size: 6rem;
+text-align: center;
+bottom: 40%;
+}
+.again{
+    height: 6rem;
+    width: 8%;
+    border-radius: 9px;
+ position: absolute;
+ left: 1%;
+ right: 2%;
+ top:3%;
+ font-size: 2rem;
+ font-weight: 500;
+ cursor: pointer;
+}
+.between{
+     position: absolute;
+ right: 1%;
+ top:4%;
+ font-size: 1.8rem;
+ font-weight: 500;
+ cursor: pointer;
+}
+.guess{
+    position: absolute;
+    bottom: 1%;
+    color: black;
+    background-color: #eee;
+ width: 20rem;
+ height: 10rem;
+ /* padding: 2rem 3rem; */
+ text-align: center;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ /* margin-bottom: p; */
+ font-size: 6rem;
+ font-weight: 400;
+
+ transform: translate(-35%, 50%);
+}
+.total-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr ;
+    gap: 22rem;
+    /* padding: 10rem; */
+}
+.left-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+   margin-left: 14rem;
+   padding-top: 12rem;
+  
+}
+.checkbox{
+height: 100px;
+width: 200px;
+border: 4px solid white;
+background-color: #222;
+}
+.check{
+   height: 70px; 
+   width: 150px;
+   margin-top:3rem;
+  
+   font-size: 1.8rem;
+   font-weight: 500;
+   text-align: center;
+}
+.right-section{
+    display: flex;
+    flex-direction: column;
+   
+    align-items: first baseline;
+   margin-left: 14rem;
+   padding-top: 12rem;
+   font-size: 2.5rem;
+   gap: 2rem;
+   font-weight: 500;
+  
+  
+}
+.start{
+    margin-bottom: 5rem;
+}
+/* 💻 Laptops & Tablets */
+@media (min-width: 769px) and (max-width: 1200px) {
+  h1 {
+    font-size: 5rem;
+  }
+
+  .guess {
+    width: 16rem;
+    height: 9rem;
+    font-size: 5rem;
+  }
+
+  .checkbox {
+    width: 180px;
+    height: 80px;
+  }
+
+  .check {
+    width: 130px;
+    height: 60px;
+    font-size: 1.6rem;
+  }
+   .total-section {
+    gap: 10rem;
+  }
+}
+.checkbox{
+  font-size: 6rem;
+font-family: 'Press Start 2P', cursive;
+color: white;
+text-align: center;
+}
